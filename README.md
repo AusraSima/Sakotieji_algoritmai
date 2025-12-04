@@ -1,1 +1,0 @@
-# Sakotieji_algoritmai
